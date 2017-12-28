@@ -8,6 +8,7 @@
 - [x] ~~Layout 布局~~
 - [x] ~~Icon 图标~~
 - [x] ~~List 列表~~
+- [ ] Swipe 轮播图
 
 ## 导航
 - [x] ~~NavBar 导航栏~~
