@@ -5,26 +5,26 @@
 - [x] 表示已结束
 
 ## 布局
-- [x] ~~Layout 布局~~
-- [x] ~~Icon 图标~~
-- [x] ~~List 列表~~
+- [x] ~~Layout 布局~~  [@liujian10](https://github.com/liujian10)
+- [x] ~~Icon 图标~~ [@liujian10](https://github.com/liujian10)
+- [x] ~~List 列表~~ [@liujian10](https://github.com/liujian10)
 - [ ] Swipe 轮播图
 
 ## 导航
-- [x] ~~NavBar 导航栏~~
-- [x] ~~Drawer 抽屉~~
-- [x] ~~Menu 菜单~~
-- [x] ~~Popover 气泡~~
+- [x] ~~NavBar 导航栏~~ [@liujian10](https://github.com/liujian10)
+- [x] ~~Drawer 抽屉~~ [@liujian10](https://github.com/liujian10)
+- [x] ~~Menu 菜单~~ [@liujian10](https://github.com/liujian10)
+- [x] ~~Popover 气泡~~ [@liujian10](https://github.com/liujian10)
 - [ ] Tabs 标签页
 - [ ] TabBar 标签栏
 
 ## 数据录入
-- [x] ~~Switch 开关~~
-- [x] ~~Button 按钮~~
-- [x] ~~Input 输入~~
-- [x] ~~Textarea 多行输入~~
-- [x] ~~Radio 单选框~~
-- [x] ~~Checkbox 复选框~~
+- [x] ~~Switch 开关~~ [@liujian10](https://github.com/liujian10)
+- [x] ~~Button 按钮~~ [@liujian10](https://github.com/liujian10)
+- [x] ~~Input 输入~~ [@liujian10](https://github.com/liujian10)
+- [x] ~~Textarea 多行输入~~ [@liujian10](https://github.com/liujian10)
+- [x] ~~Radio 单选框~~ [@liujian10](https://github.com/liujian10)
+- [x] ~~Checkbox 复选框~~ [@liujian10](https://github.com/liujian10)
 - [ ] Calendar 日历
 - [ ] DatePicker 日期选择
 - [ ] Picker 选择器
@@ -38,7 +38,7 @@
 - [ ] ActionSheet 动作面板
 - [ ] Modal 对话框
 - [ ] ActivityIndicator 活动指示器
-- [x] ~~Toast 吐司~~
+- [x] ~~Toast 吐司~~ [@liujian10](https://github.com/liujian10)
 
 ## 手势操作
 - [ ] PullToRefresh 拉动刷新
